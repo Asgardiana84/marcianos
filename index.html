@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestros Sabores de Marcianos</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fff7fb;
+      color: #333;
+      line-height: 1.5;
+    }
+    header {
+      text-align: center;
+      padding: 48px 20px 32px;
+      background: linear-gradient(135deg, #ffb3d9, #b3e5fc);
+    }
+    header h1 { font-size: 2.4rem; color: #5a2d82; }
+    header p { font-size: 1.1rem; margin-top: 8px; }
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 32px 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: transform 0.2s;
+    }
+    .card:hover { transform: translateY(-4px); }
+    .scoop { font-size: 3.5rem; }
+    .product-image {
+      width: 50%;
+      max-height: 180px;
+      object-fit: contain;
+      border-radius: 12px;
+    }
+    .card h2 { font-size: 1.3rem; margin: 10px 0 6px; }
+    .card p { font-size: 0.95rem; color: #666; }
+    .price { display: inline-block; margin-top: 12px; font-weight: bold; color: #e91e63; }
+    .wa-btn {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 10px 18px;
+      background: #25d366;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 999px;
+      font-size: 0.95rem;
+    }
+    .wa-btn:hover { background: #1ebe5b; }
+    .wa-section { text-align: center; padding: 8px 16px 32px; }
+    .wa-section p { margin-bottom: 12px; font-size: 1.05rem; }
+    footer {
+      text-align: center;
+      padding: 24px;
+      background: #5a2d82;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img class="product-image" src="images/logo.png" alt="Chocolate Nitro">
+    <h3>🛸 Pilotos en Competencia 🛸</h3>
+ 
+  </header>
+
+  <main>
+    <div class="card">
+      <div class="scoop"><img class="product-image" src="images/01choconitro.jpg" alt="Chocolate Nitro"></div>
+      
+     
+      <p>Postre helado sabor a chocolate con salsa de Chocolate</p>
+      <span class="price">$1500</span><br>
+    </div>
+
+    <div class="card">
+      <div class="scoop"><img class="product-image" src="images/02chocovolcanico.jpg" alt="Chocolate Volcánico"></div>
+      
+      <p>Postre helado sabor a chocolate con salsa de Dulce de Leche</p>
+      <span class="price">$1500</span><br>
+  
+    </div>
+
+    <div class="card">
+      <div class="scoop"><img class="product-image" src="images/03chocopolar.jpg" alt="Chocolate Polar"></div>
+      
+      <p>Postre helado sabor a chocolate con menta y chips</p>
+      <span class="price">$1500</span><br>
+   
+    </div>
+
+    <div class="card">
+      <div class="scoop"><img class="product-image" src="images/04ddlturbo.jpg" alt="Dulce de Leche Turbo"></div>
+      
+      <p>Postre helado sabor a Dulce de Leche con salsa de Dulce de Leche</p>
+      <span class="price">$1500</span><br>
+    
+    </div>
+
+    <div class="card">
+      <div class="scoop"><img class="product-image" src="images/05ddlmeteoro.jpg" alt="Dulce de Leche Meteoro"></div>
+    
+      <p>Postre helado sabor a Dulce de Leche con chips y salsa de Chocolate</p>
+      <span class="price">$1500</span><br>
+      
+    </div>
+
+    <div class="card">
+      <div class="scoop"><img class="product-image" src="images/06ddlnebuloso.jpg" alt="Dulce de Leche Nebuloso"></div>
+      
+      <p>Postre helado sabor Dulce de leche con Nube de Coco</p>
+      <span class="price">$1500</span><br>
+
+    </div>
+
+        <div class="card">
+      <div class="scoop"><img class="product-image" src="images/07flan.jpg" alt="Flan Espacial"></div>
+      
+      <p>Flan helado sabor a Vainilla y salsa de Dulce de Leche</p>
+      <span class="price">$1500</span><br>
+
+    </div>
+
+        <div class="card">
+      <div class="scoop"><img class="product-image" src="images/08vainilla.jpg" alt="Vainilla Fantástica"></div>
+      
+      <p>Postre helado sabor a Vainilla con colorante comestible</p>
+      <span class="price">$1500</span><br>
+
+    </div>
+
+        <div class="card">
+      <div class="scoop"><img class="product-image" src="images/09cookies.jpg" alt="Cookies Galaxy"></div>
+      
+      <p>Postre helado sabor a Cookies and Cream con galletitas trituradas</p>
+      <span class="price">$1500</span><br>
+
+    </div>
+
+        <div class="card">
+      <div class="scoop"><img class="product-image" src="images/10capuchino.jpg" alt="Capuchino Eclipse"></div>
+      
+      <p>Postre helado sabor a Café y Chocolate</p>
+      <span class="price">$1500</span><br>
+
+    </div>
+
+        <div class="card">
+      <div class="scoop"><img class="product-image" src="images/11banana.jpg" alt="Banana Cósmica"></div>
+      
+      <p>Postre helado sabor a Banana con salsa de Dulce de Leche</p>
+      <span class="price">$1500</span><br>
+
+    </div>
+
+        <div class="card">
+      <div class="scoop"><img class="product-image" src="images/12frutilla.jpg" alt="Frutilla Estelar"></div>
+      
+      <p>Postre helado sabor a Frutilla con salsa de Frutilla</p>
+      <span class="price">$1500</span><br>
+
+    </div>
+
+        <div class="card">
+      <div class="scoop"><img class="product-image" src="images/13frutibana.jpg" alt="Frutibana Tropical"></div>
+      
+      <p>Postre helado sabor a Frutilla y Banana con salsa Pico Dulce</p>
+      <span class="price">$1500</span><br>
+
+    </div>
+
+        <div class="card">
+      <div class="scoop"><img class="product-image" src="images/extraterrestre.jpg" alt="Misión Extraterrestre"></div>
+      
+      <p>Helado de Agua sabor Cítrico</p>
+      <span class="price">$1000</span><br>
+    </div>
+
+            <div class="card">
+      <div class="scoop"><img class="product-image" src="images/galactico.jpg" alt="Galáctico"></div>
+      
+      <p>Helado de Agua sabor Frutos Rojos</p>
+      <span class="price">$1000</span><br>
+    </div>
+
+            <div class="card">
+      <div class="scoop"><img class="product-image" src="images/frutiverso.jpg" alt="Frutiverso"></div>
+      
+      <p>Helado de Agua sabor Multifruta</p>
+      <span class="price">$1000</span><br>
+    </div>
+    
+  </main>
+
+  <section class="wa-section">
+    <p>¿Querés hacer un pedido? Escribime directamente.</p>
+    <a class="wa-btn" href="https://wa.me/5491122521281?text=Hola%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">📱 Pedir por WhatsApp</a>
+  </section>
+
+  <footer>
+    <p>© 2026 Marcianos en Carrera</p>
+  </footer>
+
+</body>
+</html>
