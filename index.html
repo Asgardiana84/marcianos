@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sabores de Marcianos</title>
+  <title>Nuestros Sabores de Marcianos</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -43,6 +43,12 @@
       object-fit: contain;
       border-radius: 12px;
     }
+    @media (max-width: 600px) {
+      .logo-image {
+        width: min(90vw, 520px);
+        max-width: 100%;
+      }
+    }
     .card h2 { font-size: 1.3rem; margin: 10px 0 6px; }
     .card p { font-size: 0.95rem; color: #666; }
     .price { display: inline-block; margin-top: 12px; font-weight: bold; color: #e91e63; }
@@ -71,10 +77,8 @@
 <body>
 
   <header>
-    <img class="product-image" src="images/logo.png" alt="Chocolate Nitro">
-    <p> 🛸 🛸 🛸 🛸 🛸 🛸</p>
-    <h3>Sabores de Marcianos</h3>
-    <p> 🛸 🛸 🛸 🛸 🛸 🛸</p>
+    <img class="product-image logo-image" src="images/logo.png" alt="Marcianos en Carrera Logo">
+    
  
   </header>
 
@@ -207,12 +211,14 @@
   </main>
 
   <section class="wa-section">
-    <p>¿Querés hacer un pedido? Escribime directamente.</p>
+    
+    <p>Hacé tu pedido por WhatsApp y pasá a retirarlo</p>
+
     <a class="wa-btn" href="https://wa.me/5491122521281?text=Hola%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">📱 Pedir por WhatsApp</a>
   </section>
 
   <footer>
-    <p>© 2026 Marcianos en Carrera</p>
+    <p>© 2026 Marcianos en Carrera - Castelar, Buenos Aires</p>
   </footer>
 
 </body>
